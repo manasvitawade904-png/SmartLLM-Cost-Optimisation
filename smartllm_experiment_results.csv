@@ -1,0 +1,547 @@
+Question,Baseline Answer,Optimised Answer,Baseline Input Tokens,Optimised Input Tokens,Baseline Output Tokens,Optimised Output Tokens,Baseline Cost USD,Optimised Cost USD,Cache Status,Selected Model
+What is Artificial Intelligence?,"At its core, **Artificial Intelligence (AI)** refers to the simulation of human intelligence in machines programmed to think, learn, adapt, and problem-solve like humans. 
+
+Rather than just following strict, pre-written rules (like a traditional computer program), AI systems use data and algorithms to recognize patterns, make decisions, and improve over time on their own.
+
+Here is a breakdown to help understand AI better:
+
+---
+
+### 1. How Does AI Work?
+AI relies on a combination of **huge amounts of data**, **fast processing power**, and **complex algorithms**. The main engine driving modern AI is **Machine Learning (ML)**, where computers are trained on data rather than explicitly programmed for every possible scenario. 
+
+*   **Traditional Programming:** You give the computer the *rules* and the *data*, and it gives you the *answer*.
+*   **Machine Learning (AI):** You give the computer the *data* and the *answers*, and it figures out the *rules*.
+
+### 2. Common Types of AI
+AI is generally categorized by its capabilities:
+*   **Narrow AI (Weak AI):** This is the only type of AI that currently exists. It is designed to perform a specific task exceptionally well (e.g., facial recognition, driving a car, playing chess, or translating languages). Siri, Alexa, and ChatGPT are all forms of Narrow AI.
+*   **Artificial General Intelligence (AGI) (Strong AI):** This is theoretical AI that would possess the ability to understand, learn, and apply knowledge across *any* intellectual task, just like a human. AGI does not exist yet.
+*   **Artificial Superintelligence (ASI):** A hypothetical future stage where AI surpasses human intelligence across all domains. This currently only exists in science fiction.
+
+### 3. Key Subfields of AI
+*   **Machine Learning (ML):** Teaching computers to learn from data without being explicitly programmed.
+*   **Deep Learning:** A more advanced subset of ML that uses multi-layered ""neural networks"" inspired by the human brain. It powers advanced tasks like image recognition and self-driving cars.
+*   **Natural Language Processing (NLP):** The ability of computers to understand, interpret, and generate human language (e.g., chatbots, translation tools).
+*   **Computer Vision:** Allowing computers to ""see"" and interpret visual information from the world (e.g., medical scans, security cameras).
+
+### 4. Examples of AI in Everyday Life
+You likely interact with AI dozens of times a day without realizing it:
+*   **Recommendation Algorithms:** Netflix, Spotify, and TikTok predicting what movies, songs, or videos you want to see next.
+*   **Navigation:** Google Maps or Waze calculating the fastest route and predicting traffic in real-time.
+*   **Virtual Assistants:** Siri, Google Assistant, and Alexa answering questions and setting reminders.
+*   **Finance:** Banks using AI to detect fraudulent credit card transactions instantly.
+*   **Generative AI:** Tools like ChatGPT (text) and Midjourney (images) that can create original content from simple text prompts.
+
+### Summary
+Artificial Intelligence is not a single technology, but a broad umbrella of tools that allow machines to mimic human cognitive functions. It is transforming industries from healthcare and education to entertainment and transportation, fundamentally changing how humans live and work.","At its core, **Artificial Intelligence (AI)** refers to the simulation of human intelligence in machines programmed to think, learn, adapt, and solve problems like humans. 
+
+Think of AI not as a single technology, but as a broad umbrella term for any computer system that exhibits traits associated with a human mind—such as learning, reasoning, perception, and language understanding.
+
+Here is a breakdown to help you understand AI completely:
+
+---
+
+### 1. How Does AI Work?
+Traditionally, computers are given strict instructions (code) by humans to do specific tasks. If a situation happens that the programmer didn’t anticipate, the computer gets stuck.
+
+AI—specifically **Machine Learning**—flips this. Instead of giving the computer rules, we give it **data** and let it figure out the rules on its own. 
+* **Example:** If you want a traditional computer to recognize cats, you have to write thousands of rules about whiskers, pointy ears, and fur. With AI, you show the computer 10,000 pictures of cats, and it learns to identify the patterns of ""cat-ness"" by itself.
+
+### 2. The Main Branches of AI
+AI is a vast field, but it is generally broken down into these key areas:
+
+* **Machine Learning (ML):** Teaching computers to learn from data without being explicitly programmed. (e.g., Netflix recommending shows based on what you watched before).
+* **Deep Learning:** A subset of ML inspired by the human brain, using artificial ""neural networks."" It powers the most advanced AI today, including self-driving cars and facial recognition.
+* **Natural Language Processing (NLP):** Giving computers the ability to understand, interpret, and generate human language. (e.g., Siri, Alexa, and ChatGPT).
+* **Computer Vision:** Allowing computers to ""see"" and interpret visual information from the world. (e.g., medical imaging analysis or security cameras tracking movement).
+* **Robotics:** Combining AI with physical machinery so robots can navigate complex, changing environments (e.g., factory assembly lines or Mars rovers).
+
+### 3. Types of AI (By Capability)
+AI is often categorized into two types:
+
+* **Narrow AI (Weak AI):** This is all the AI we have today. It is designed to perform a *single specific task* (like playing chess, translating languages, or driving a car). It cannot think outside its programming.
+* **Artificial General Intelligence (AGI):** This is theoretical AI that would match or exceed human intelligence across *all* domains. An AGI could learn to write poetry, do taxes, and fold laundry, adapting to any intellectual task just like a human. **We do not have AGI yet.**
+
+### 4. Where Do We Use AI Every Day?
+You likely use AI dozens of times a day without realizing it:
+* **Social Media Feeds:** Algorithms on TikTok, Instagram, and X (Twitter) curate content based on your interests.
+* **Navigation:** Google Maps or Apple Maps predicting traffic and finding the fastest route.
+* **Finance:** Banks using AI to instantly detect fraudulent credit card transactions.
+* **Customer Service:** Chatbots that answer your questions on retail websites.
+* **Email:** Spam filters that keep junk out of your inbox.
+
+### Summary
+Artificial Intelligence is the science of making machines smart. While it doesn't have feelings, consciousness, or a soul, it is becoming remarkably good at processing vast amounts of data and performing tasks that traditionally required human cognition.",6,0,703,0,0.0,0.0,CACHE HIT,Cache
+Explain machine learning with an example.,"At its core, **Machine Learning (ML)** is a branch of Artificial Intelligence (AI) where, instead of explicitly programming a computer with hard-coded rules to solve a problem, you **train** it using data so it can learn the rules on its own.
+
+### The Traditional Programming vs. Machine Learning Analogy
+
+*   **Traditional Programming:** You write the *Rules* and feed in the *Data*, and the computer outputs the *Answers*.
+*   **Machine Learning:** You feed in the *Data* and the corresponding *Answers*, and the computer figures out the *Rules*.
+
+---
+
+### A Real-World Example: Filtering Spam Emails
+
+Imagine you want to build a system that automatically sends spam emails to the junk folder. 
+
+#### 1. The Traditional Approach (Hard to do)
+You would have to write thousands of rules for the computer:
+* *Rule 1:* If the email contains ""Free money,"" it's spam.
+* *Rule 2:* If it contains ""Win a cruise,"" and the sender is unknown, it's spam.
+* *Rule 3:* If it has excessive exclamation points, it's spam.
+
+This becomes impossible to maintain because spammers constantly change their tactics to bypass your rules.
+
+#### 2. The Machine Learning Approach (Smart and adaptable)
+Instead of writing rules, you take a different path:
+1.  **Gather Data:** You collect 10,000 emails that humans have already labeled as ""Spam"" or ""Not Spam"" (this is called the **training dataset**).
+2.  **Extract Features:** You teach the computer to look for patterns. For example: How often does the word ""Urgent"" appear? What time was it sent? Are there links inside?
+3.  **Training:** You feed this data into a Machine Learning **algorithm**. The algorithm analyzes the emails, finds correlations (e.g., ""Emails with 'Urgent' + a suspicious link are 95% likely to be spam""), and builds an internal mathematical model.
+4.  **Prediction:** Now, when a brand-new email arrives that the computer has never seen before, it runs the email through its learned model and predicts: *""There is a 98% chance this is spam.""*
+
+### What happens if it makes a mistake?
+If the ML model makes a mistake (like sending a legitimate email from your boss to the spam folder), you correct it. The system uses that correction to update its internal logic so it doesn't make the same mistake next time. **It learns from experience.**
+
+### Other everyday examples of ML:
+*   **Netflix / Spotify Recommendations:** Learning your viewing/listening habits to suggest the next show or song you'll like.
+*   **Self-Driving Cars:** Processing millions of hours of driving data to learn when to brake, turn, or accelerate.
+*   **Face Recognition:** Learning the unique geometry of your face to unlock your smartphone.","At its core, **Machine Learning (ML)** is a branch of Artificial Intelligence (AI) where, instead of explicitly writing rules in code to tell a computer how to solve a problem, you **feed the computer data and let it figure out the rules on its own.**
+
+Think of it like teaching a child rather than programming a robot. 
+
+---
+
+### The Classic Example: Spotting Spam Emails
+
+Imagine you want to build a system to filter out spam emails. 
+
+#### 1. The Traditional Programming Way (No Machine Learning)
+If you tried to do this the old-fashioned way, you would have to write a massive list of hard rules for the computer:
+* *If the email contains ""Win a free iPhone"", it's spam.*
+* *If the email contains ""Nigerian Prince"", it's spam.*
+* *If the email is from ""Mom"", it's not spam.*
+
+**The Problem:** Spammers are smart. They change words slightly (e.g., ""W1n a fr33 iPh0ne"") to trick your rules. Your rigid program would constantly fail, and you’d have to manually update the rules every single day.
+
+#### 2. The Machine Learning Way
+Instead of writing rules, you take a **learning algorithm** and give it a training dataset consisting of thousands of emails that humans have already labeled as ""Spam"" or ""Not Spam.""
+
+* **Data In:** You feed the computer 10,000 emails (5,000 spam, 5,000 normal).
+* **Pattern Recognition:** The ML algorithm analyzes the emails and looks for patterns. It might notice things humans don't easily see—like certain combinations of punctuation, specific tracking links, or unusual sending times. 
+* **Model Creation:** Based on these patterns, the computer creates its own internal set of rules (a **model**). 
+* **Prediction:** Now, when a brand new email arrives that the computer has never seen before, it runs it through its learned model and calculates a probability: *""There is a 98% chance this is spam.""*
+
+If the computer makes a mistake (e.g., it marks an email from your boss as spam), you correct it. The algorithm learns from that mistake and adjusts its internal rules so it doesn't happen again.
+
+---
+
+### Real-World Examples You Use Every Day
+
+* **Netflix / Spotify Recommendations:** They look at what you have watched or listened to in the past, find millions of other users with similar tastes, and predict what you’ll want to enjoy next.
+* **Self-Driving Cars:** They ingest millions of hours of driving footage from cameras and sensors, learning to recognize pedestrians, traffic lights, and other cars by example rather than by rigid human programming.
+* **Facial Recognition:** When your phone unlocks by scanning your face, it isn't matching a flat photo; it's using ML to measure the distances between your eyes, nose, and jawline based on thousands of examples of your face.",8,0,627,0,0.0,0.0,CACHE HIT,Cache
+What is Python programming?,"**Python** is a popular, high-level, and general-purpose programming language. Created by Guido van Rossum and first released in 1991, Python's design philosophy emphasizes code readability with its notable use of significant whitespace.
+
+In simple terms, Python is a tool used by humans to tell computers what to do. Because it is designed to be easy to read and write, it looks a lot like plain English, making it the **ideal language for beginners**, while still being powerful enough for experts.
+
+Here is a breakdown of what makes Python so special and popular:
+
+### 1. Key Features of Python
+* **Easy to Learn and Read:** Python’s syntax (the grammar of the language) is very clean. For example, to print ""Hello, World!"" on the screen, you simply write:
+  ```python
+  print(""Hello, World!"")
+  ```
+  *(In older languages like C++ or Java, this would take several lines of complex code.)*
+* **Interpreted Language:** Python processes code line by line as it runs. If there is an error, it stops immediately, which makes debugging (finding mistakes) much easier.
+* **Dynamically Typed:** You don't have to manually declare the type of data a variable holds (like integer, string, etc.)—Python figures it out automatically.
+* **Extensive Libraries:** Python has a massive collection of pre-written code modules and libraries (like NumPy, Pandas, TensorFlow, and Django) that allow programmers to build complex applications without starting from scratch.
+* **Cross-Platform:** Python can run on various operating systems, including Windows, macOS, Linux, and Raspberry Pi.
+
+---
+
+### 2. What is Python Used For?
+Python is a ""general-purpose"" language, meaning it can be used for almost anything. Some of its most common applications include:
+
+* **Artificial Intelligence (AI) and Machine Learning (ML):** Python is the undisputed king of AI. Libraries like TensorFlow, PyTorch, and Scikit-Learn make it the go-to language for training neural networks and building smart systems.
+* **Data Science and Data Analytics:** Using libraries like Pandas and NumPy, data scientists use Python to analyze massive datasets, clean data, and create visual graphs.
+* **Web Development:** Frameworks like Django and Flask allow developers to build secure and scalable websites and web apps. (Instagram and Spotify use Python heavily).
+* **Automation and Scripting:** Python is great for automating boring, repetitive tasks—like renaming hundreds of files, scraping data from websites, or auto-generating emails.
+* **Software and Game Development:** It is used to build desktop applications and prototypes of video games.
+
+---
+
+### 3. Why is Python So Popular Right Now?
+Python has consistently ranked at or near the very top of programming language popularity indexes (like the TIOBE index and GitHub trends). It is popular because:
+* **It lowers the barrier to entry:** Anyone from biologists to financial analysts can learn basic Python to help with their work.
+* **Huge community:** If you get stuck on a coding problem, chances are thousands of people have already solved it on Stack Overflow or Reddit.
+* **High demand:** Companies across all industries are desperately hiring Python developers.
+
+### Summary
+If you are completely new to programming, Python is almost always the best language to start with because it lets you focus on **solving problems** rather than fighting with complicated computer syntax.","**Python** is a high-level, interpreted programming language known for its simplicity, readability, and versatility. Created by Guido van Rossum and first released in 1991, its design philosophy emphasizes code readability with the use of significant indentation.
+
+Here is a comprehensive breakdown of what Python is, why it is so popular, and how it works.
+
+---
+
+### 1. Key Characteristics of Python
+
+* **Easy to Read and Write:** Python’s syntax resembles standard English. It avoids complex punctuation and uses whitespace (indentation) to define code blocks, making it easier for humans to read and understand.
+* **Interpreted:** Python code does not need to be compiled into binary code before running. An interpreter executes the code line by line, making it easier to test and debug programs.
+* **Dynamically Typed:** You don't need to explicitly declare the data type of a variable (e.g., integer, string) when you create it. Python figures it out automatically at runtime.
+* **High-Level:** Python manages system-level details (like memory management) automatically, allowing developers to focus on solving problems rather than technical housekeeping.
+* **Object-Oriented & Procedural:** Python supports multiple programming paradigms, meaning you can write code using functions, objects, or a combination of both.
+
+---
+
+### 2. Why is Python So Popular?
+
+Python is currently one of the most popular programming languages in the world. This is due to several factors:
+
+* **Beginner-Friendly:** Its simple syntax makes it the #1 language recommended for absolute beginners.
+* **Massive Ecosystem (Libraries & Frameworks):** Python has pre-written code packages for almost any task imaginable. 
+    * *Data Science & AI:* Pandas, NumPy, Scikit-learn, TensorFlow, PyTorch.
+    * *Web Development:* Django, Flask, FastAPI.
+    * *Automation & Scraping:* BeautifulSoup, Selenium, Requests.
+* **Versatility:** Python isn't locked into one niche. It is used in web development, data science, artificial intelligence, automation, game development, and cybersecurity.
+* **Strong Community:** A massive global community means endless tutorials, forums (like Stack Overflow), and third-party tools are readily available.
+
+---
+
+### 3. What Does Python Code Look Like?
+
+Here is a simple comparison of how Python prioritizes readability:
+
+**Printing ""Hello, World!""**
+```python
+print(""Hello, World!"")
+```
+
+**Checking if a number is even or odd (using indentation):**
+```python
+number = 7
+
+if number % 2 == 0:
+    print(""Even number"")
+else:
+    print(""Odd number"")
+```
+
+---
+
+### 4. What is Python Used For?
+
+* **Artificial Intelligence (AI) and Machine Learning (ML):** Python is the undisputed king of AI because of its powerful libraries that handle complex mathematical computations easily.
+* **Data Analysis and Visualization:** Analysts use Python to process massive datasets and create charts.
+* **Web Development:** Backend servers for popular sites like Instagram, Spotify, and YouTube are built using Python frameworks.
+* **Automation (Scripting):** Python is great for automating boring, repetitive tasks—like renaming hundreds of files, organizing folders, or sending automated emails.
+* **Software Testing:** Developers use Python to automate testing for software applications.
+
+---
+
+### Summary: Pros and Cons
+
+**Pros:**
+* Easy to learn and use.
+* Speeds up development time (write less code to achieve more).
+* Huge job market and career opportunities.
+
+**Cons:**
+* **Slower Execution Speed:** Because it is interpreted and dynamically typed, Python is generally slower than compiled languages like C++ or Java.
+* **Mobile Development:** Python is rarely used for building mobile apps (Android/iOS), where languages like Swift or Kotlin dominate.
+
+### How to Get Started
+To run Python, you simply download it from [python.org](https://www.python.org/), install it, and write code using a text editor or an Integrated Development Environment (IDE) like **VS Code** or **PyCharm**.",6,0,724,0,0.0,0.0,CACHE HIT,Cache
+Explain the architecture of a RAG system.,"**Retrieval-Augmented Generation (RAG)** is an architectural pattern that enhances the capabilities of a Large Language Model (LLM) by combining it with an external knowledge base. 
+
+Standard LLMs are limited by their training data—they don't know about private company data, recent events, or niche documents, and they can ""hallucinate"" facts. RAG solves this by **retrieving** relevant documents from a database and **augmenting** the LLM’s prompt with that specific context, allowing it to **generate** an accurate, grounded response.
+
+Here is a detailed breakdown of the standard RAG architecture, divided into two main phases: **Data Ingestion (Prep)** and **Runtime (Inference)**.
+
+---
+
+### Phase 1: Data Ingestion (Offline Pipeline)
+Before a user can ask questions, your data must be processed and stored in a way that the system can search through it efficiently. This usually happens in the background.
+
+```
+[ Raw Documents ] -> [ Chunking ] -> [ Embedding Model ] -> [ Vector Database ]
+```
+
+1. **Data Sources:** These are your raw documents (PDFs, Notion pages, SQL databases, Confluence, APIs, etc.).
+2. **Text Chunking:** LLMs have context windows and token limits. Documents are broken down into smaller, manageable chunks (e.g., 200–500 tokens). Overlapping chunks are often used to prevent cutting sentences in awkward places.
+3. **Embedding Model:** A specialized machine learning model (e.g., OpenAI’s `text-embedding-3`, or open-source models like BGE or MiniLM) converts each text chunk into a **vector** (a long list of numbers). These vectors capture the *semantic meaning* of the text.
+4. **Vector Database:** The vectors, along with the original text chunks and metadata (source, author, date), are stored in a specialized database (e.g., Pinecone, Chroma, FAISS, pgvector, Milvus). Vector DBs are optimized for similarity search.
+
+---
+
+### Phase 2: Runtime / Inference (Online Pipeline)
+When a user asks a question, the system springs into action to fetch the right data and generate an answer.
+
+```
+[ User Query ] 
+      │
+      ▼
+[ Query Embedding ] ──> [ Vector Search ] ──> [ Top-K Relevant Chunks ]
+                                                      │
+[ LLM ] <── [ Augmented Prompt (Query + Context) ] <────┘
+   │
+   ▼
+[ Final Response ]
+```
+
+#### Step 1: User Query & Embedding
+The user submits a prompt (e.g., *""What is our company policy on remote work?""*). The system takes this query and passes it through the **exact same embedding model** used in the ingestion phase, turning the query into a vector.
+
+#### Step 2: Retrieval
+The system queries the Vector Database using the query vector to find the top $K$ most semantically similar text chunks (using mathematical metrics like Cosine Similarity or Euclidean Distance). 
+* *Result:* You now have 3 to 5 specific paragraphs from your company handbook, rather than searching the whole document manually.
+
+#### Step 3: Augmentation (Prompt Construction)
+The system takes the user's original query and the retrieved text chunks and combines them into a single prompt template. A typical prompt looks like this:
+
+> *""You are a helpful assistant. Answer the user's question using **only** the provided context below. If you don't know the answer, say 'I don't know.'*
+> 
+> *Context:*
+> *[Chunk 1: Remote work policy allows 2 days WFH...]*
+> *[Chunk 2: Core hours are 10 AM to 4 PM...]*
+> 
+> *User Question: Can I work from home on Fridays?""*
+
+#### Step 4: Generation
+The augmented prompt is sent to the LLM (e.g., GPT-4, Claude 3.5 Sonnet, Llama 3). Because the answer is explicitly present in the context, the LLM synthesizes the information and generates a precise, fact-based response for the user.
+
+---
+
+### Advanced RAG Architecture Patterns
+Basic RAG (described above) often fails if the retrieval step misses the right document. Modern production systems use **Advanced RAG** architectures:
+
+1. **Pre-Retrieval Optimization:**
+   * **Query Rewriting/Expansion:** Using an LLM to rewrite the user's ambiguous query into a better search query.
+   * **Routing:** Directing the query to different vector databases depending on the topic (e.g., HR policy vs. Tech documentation).
+
+2. **Post-Retrieval Optimization:**
+   * **Reranking (Cross-Encoders):** Vector search is fast but sometimes retrieves loosely related items. A reranker (like Cohere Rerank) takes the top 20 results, deeply analyzes them against the query, and re-orders them to put the absolute best 3 results at the top.
+   * **Context Compression:** Removing irrelevant sentences from the retrieved chunks to save tokens and reduce LLM confusion.
+
+3. **Evaluation & Guardrails:**
+   * **Faithfulness Checks:** Ensuring the LLM actually used the provided context and didn't hallucinate.
+   * **Safety Filters:** Scanning inputs and outputs for PII (Personally Identifiable Information) or toxic content.
+
+---
+
+### Summary of Tech Stack Components
+* **Orchestration Frameworks:** LangChain, LlamaIndex, Haystack (to glue the steps together).
+* **Embedding Models:** OpenAI, Cohere, Hugging Face Transformers.
+* **Vector Databases:** Pinecone, Qdrant, Weaviate, Milvus, PostgreSQL (with pgvector).
+* **LLMs:** OpenAI (GPT-4o), Anthropic (Claude 3.5), Meta (Llama 3 - self-hosted).","**Retrieval-Augmented Generation (RAG)** is an architecture designed to optimize the output of a Large Language Model (LLM) by referencing an authoritative knowledge base outside of its training data before generating a response. 
+
+The architecture solves two major LLM problems: **hallucinations** (making things up) and **outdated knowledge** (cutoff dates).
+
+A complete RAG architecture is split into two main pipelines:
+1. **The Ingestion (Indexing) Pipeline** (Offline)
+2. **The Retrieval & Generation Pipeline** (Online/Runtime)
+
+---
+
+### High-Level Architecture Diagram
+
+```text
+[ INGESTION PIPELINE (Offline) ]
+Documents ---> Chunking ---> Embedding Model ---> Vector Database
+                                                       |
+[ RETRIEVAL & GENERATION PIPELINE (Online) ]           |
+User Query ---> Embedding Model                        |
+      |                 |                              |
+      |                 v                              v
+      |         [Query Vector] -----(Similarity Search)---+
+      |                                                |
+      v                                                v
+Prompt Template + Context <----------------- Top-K Relevant Chunks
+      |
+      v
+  [  LLM  ] ---> Final Answer
+```
+
+---
+
+### Phase 1: The Ingestion Pipeline (Data Preparation)
+
+Before any queries are answered, your unstructured data (PDFs, Markdown files, databases, Notion pages) must be prepared and stored.
+
+1. **Document Loading:** Raw data is extracted from diverse sources (PDFs, APIs, databases) using document loaders.
+2. **Chunking:** LLMs cannot ingest an entire library at once, and search is more accurate over small, focused passages. The text is broken into smaller pieces (chunks), usually ranging from 256 to 1024 tokens. 
+   * *Techniques:* Fixed-size chunking, paragraph-based chunking, or semantic chunking (which breaks text based on topic changes).
+3. **Embedding Generation:** Each text chunk is passed through an **Embedding Model** (e.g., OpenAI `text-embedding-3`, Cohere, or open-source models like BAAI BGE). This converts the text into a high-dimensional vector (a list of numbers) that represents its semantic meaning.
+4. **Vector Database Storage:** The vectors, along with the raw text chunks and metadata (e.g., source URL, page number, timestamp), are saved in a **Vector Database** (e.g., Pinecone, Milvus, Chroma, Weaviate, or pgvector).
+
+---
+
+### Phase 2: The Retrieval Pipeline (Runtime)
+
+When a user interacts with the system, the runtime process begins.
+
+1. **User Query:** The user submits a question (e.g., *""What was our Q3 revenue growth?""*).
+2. **Query Embedding:** The user's prompt is transformed into a vector using the **exact same embedding model** used in the ingestion phase.
+3. **Similarity Search:** The system compares the query vector against all vectors in the vector database using mathematical metrics like **Cosine Similarity** or **Euclidean Distance**.
+4. **Retrieval (Top-K):** The database returns the most semantically relevant chunks (typically the top 3 to 10 chunks) related to the user's query, regardless of whether they share the exact same keywords.
+
+---
+
+### Phase 3: The Augmentation & Generation Pipeline (Runtime)
+
+Once the relevant context is found, it is combined with the original query to prompt the LLM.
+
+1. **Augmentation (Context Injection):** The original user query and the retrieved text chunks are combined into a structured prompt template.
+   * *Example Template:*
+     > *""You are a helpful assistant. Answer the user's question using **only** the provided context. If the answer is not in the context, say 'I don't know.'*  
+     > *CONTEXT: [Retrieved Chunk 1] [Retrieved Chunk 2]*  
+     > *QUESTION: [User Query]""*
+2. **Generation:** This combined, ""augmented"" prompt is sent to the LLM (e.g., GPT-4, Claude 3.5, Llama 3).
+3. **Output:** The LLM reads the context, synthesizes the information, and generates a factual, grounded response (often with citations pointing to the original chunks).
+
+---
+
+### Advanced RAG Architecture (Production Enhancements)
+
+A naive RAG setup often fails in production. Real-world enterprise systems add intermediate layers to improve accuracy:
+
+* **Hybrid Search:** Combines semantic search (vectors) with traditional keyword search (BM25/sparse vectors) to handle both conceptual queries and exact matches (e.g., product IDs, acronyms).
+* **Query Transformation (Pre-Retrieval):** If a user asks a vague question, a lightweight LLM rewrites the query or breaks it down into sub-queries before searching the database.
+* **Re-ranking (Post-Retrieval):** The vector database retrieves the top 20–50 chunks quickly. A specialized **Cross-Encoder / Re-ranker** model (like Cohere Rerank) then re-scores them to ensure only the absolute best 3–5 chunks are sent to the LLM. This saves cost and reduces context clutter.
+* **Context Compression:** Stripping out irrelevant sentences from the retrieved chunks to keep the prompt clean and token-efficient.
+
+---
+
+### The Typical RAG Tech Stack
+
+| Layer | Popular Tools / Technologies |
+| :--- | :--- |
+| **Orchestration Frameworks** | LangChain, LlamaIndex, Haystack |
+| **Vector Databases** | Pinecone, Weaviate, Qdrant, Milvus, pgvector (PostgreSQL) |
+| **Embedding Models** | OpenAI, Cohere Embed, HuggingFace (Sentence Transformers) |
+| **LLMs (Generation)** | Anthropic Claude, OpenAI GPT-4o, Meta Llama 3, Mistral |
+| **Evaluation/Observability** | Ragas, Arize Phoenix, LangSmith, TruLens |",10,0,1275,0,0.0,0.0,CACHE HIT,Cache
+Compare supervised and unsupervised learning.,"**Supervised learning** and **unsupervised learning** are the two primary paradigms of machine learning. The fundamental difference between them lies in the presence of data ""labels."" 
+
+Here is a comprehensive comparison based on definition, how they work, use cases, and key differences.
+
+---
+
+### 1. Supervised Learning (Learning with a Teacher)
+In supervised learning, the algorithm is trained on a **labeled dataset**. This means that every input data point is paired with the correct output (the ""ground truth""). The model's goal is to learn the mapping function between the inputs and the outputs so it can predict outputs for new, unseen data.
+
+*   **Analogy:** A student learning with a teacher who provides textbooks with answer keys. The student checks their answers and corrects their mistakes.
+*   **Common Tasks:**
+    *   **Classification:** Predicting a discrete category (e.g., Is this email *Spam* or *Not Spam*?).
+    *   **Regression:** Predicting a continuous numerical value (e.g., What will be the *price* of this house?).
+*   **Popular Algorithms:** Linear Regression, Logistic Regression, Support Vector Machines (SVM), Random Forests, Neural Networks.
+
+### 2. Unsupervised Learning (Learning without a Teacher)
+In unsupervised learning, the algorithm is given an **unlabeled dataset**. There are no correct answers provided. The model’s goal is to explore the data, find hidden patterns, group similar data points, or compress the data without human guidance.
+
+*   **Analogy:** A child sorting a massive box of unknown toys into different piles based on shapes, colors, or sizes, without anyone telling them *how* to sort them.
+*   **Common Tasks:**
+    *   **Clustering:** Grouping similar data points together (e.g., Customer segmentation based on purchasing behavior).
+    *   **Association:** Discovering rules that describe large portions of data (e.g., People who buy X also tend to buy Y).
+    *   **Dimensionality Reduction:** Simplifying data while keeping the most important information (e.g., PCA for data compression).
+*   **Popular Algorithms:** K-Means Clustering, Hierarchical Clustering, Principal Component Analysis (PCA), Apriori algorithm.
+
+---
+
+### Key Differences at a Glance
+
+| Feature | Supervised Learning | Unsupervised Learning |
+| :--- | :--- | :--- |
+| **Data Type** | Labeled data (Input + Output) | Unlabeled data (Input only) |
+| **Objective** | Predict outcomes or classify data | Discover hidden patterns or structures |
+| **Feedback Mechanism** | Direct feedback (error is measured against labels) | No feedback (model decides on its own) |
+| **Complexity** | Generally easier to measure accuracy | Harder to evaluate performance objectively |
+| **Human Intervention** | High (requires data labeling, which is costly) | Low (algorithms explore data autonomously) |
+| **Scalability** | Harder to scale (bottlenecked by manual labeling) | Easier to scale (vast amounts of unlabeled data exist) |
+
+---
+
+### Summary: Which one is better?
+Neither is better; they serve different purposes and are often used together. 
+* Use **supervised learning** when you have a specific question to answer or a target to predict (e.g., ""Will this patient develop diabetes?"").
+* Use **unsupervised learning** when you want to explore your data to understand its underlying structure (e.g., ""What are the natural customer segments in my market?"").","**Supervised Learning** and **Unsupervised Learning** are the two primary paradigms in machine learning. The fundamental difference lies in the **presence of labels** in the training data: supervised learning learns from past examples with known outcomes, while unsupervised learning discovers hidden patterns in data without predefined outcomes.
+
+Here is a detailed comparison of the two approaches.
+
+---
+
+### 1. High-Level Comparison Table
+
+| Feature | Supervised Learning | Unsupervised Learning |
+| :--- | :--- | :--- |
+| **Input Data** | **Labeled** data (Input features + Ground truth output) | **Unlabeled** data (Input features only) |
+| **Analogy** | Learning with a teacher / Studying with an answer key | Self-directed exploration / Figuring out a puzzle without a picture |
+| **Objective** | Predict outcomes/labels for new, unseen data | Discover hidden structures, patterns, or groupings in data |
+| **Feedback Mechanism**| Direct feedback (model compares its output to the true label) | No direct feedback (relies on intrinsic data properties) |
+| **Evaluation** | Straightforward (Accuracy, Precision, MSE, $R^2$) | Subjective and harder to measure (Silhouette score, Inertia) |
+| **Data Preparation** | Expensive and time-consuming (requires human labeling) | Cheaper and easier to collect (raw data) |
+
+---
+
+### 2. Supervised Learning: ""Learning with a Teacher""
+
+In supervised learning, the algorithm is provided with pairs of inputs and desired outputs: $(X, y)$. The goal is to learn a mapping function $f(X) \approx y$ so that when given a new $X$, it can accurately predict $y$.
+
+#### Primary Tasks:
+1. **Classification:** Predicting a categorical label (discrete output).
+   * *Examples:* Email spam detection (Spam / Not Spam), Medical diagnosis (Disease / No Disease), Image classification (Cat / Dog / Bird).
+2. **Regression:** Predicting a continuous numerical value.
+   * *Examples:* Predicting house prices, stock market forecasting, estimating delivery times.
+
+#### Common Algorithms:
+* Linear & Logistic Regression
+* Decision Trees & Random Forests
+* Support Vector Machines (SVM)
+* Gradient Boosting (XGBoost, LightGBM)
+* Neural Networks / Deep Learning (for labeled datasets)
+
+---
+
+### 3. Unsupervised Learning: ""Learning by Discovery""
+
+In unsupervised learning, the model receives only input data $X$ with no corresponding target labels $y$. The algorithm must evaluate the relationships between data points to extract meaningful structures, patterns, or anomalies.
+
+#### Primary Tasks:
+1. **Clustering:** Grouping similar data points together based on feature similarity.
+   * *Examples:* Customer segmentation for marketing, grouping genetic markers, news article categorization.
+2. **Dimensionality Reduction:** Compressing high-dimensional data into fewer variables while retaining meaningful variance.
+   * *Examples:* Data visualization (2D/3D plots), noise reduction, feature preprocessing.
+3. **Association Rule Learning:** Finding relationships or co-occurrences between items in a dataset.
+   * *Examples:* Market basket analysis (""People who buy bread also buy butter"").
+4. **Anomaly Detection:** Identifying outliers that deviate significantly from normal data distribution.
+   * *Examples:* Credit card fraud detection, server health monitoring.
+
+#### Common Algorithms:
+* **Clustering:** K-Means, Hierarchical Clustering, DBSCAN
+* **Dimensionality Reduction:** Principal Component Analysis (PCA), t-SNE, UMAP
+* **Association:** Apriori, FP-Growth
+* **Anomaly Detection:** Isolation Forests, One-Class SVM
+
+---
+
+### 4. Strengths and Weaknesses
+
+#### Supervised Learning
+* **Pros:** Highly accurate; results are easy to evaluate and optimize; directly solves specific, targeted business problems.
+* **Cons:** Creating labeled datasets can be extremely costly, slow, and prone to human labeling errors; cannot easily detect patterns outside the scope of the provided labels.
+
+#### Unsupervised Learning
+* **Pros:** Works with abundant, raw, unlabeled data; can uncover unexpected insights or hidden patterns humans might miss; automates data preprocessing (e.g., feature reduction).
+* **Cons:** Less deterministic; harder to evaluate whether the results are ""correct"" without domain expertise; computationally intensive; can produce noisy or uninterpretable groupings.
+
+---
+
+### 5. Summary / When to Use Which?
+
+* **Use Supervised Learning when:** You have a specific question to answer, you know what the outcome looks like, and you have (or can acquire) labeled historical data.
+  * *Example: ""Will this subscriber cancel their subscription next month?""*
+* **Use Unsupervised Learning when:** You have a large amount of data and want to explore it, understand customer behavior, compress features, or find anomalies without predefined assumptions.
+  * *Example: ""What distinct types of users exist on our platform?""*
+
+*(Note: There is also **Semi-Supervised Learning**, which uses a small amount of labeled data combined with a large amount of unlabeled data to get the best of both worlds.)*",7,0,749,0,0.0,0.0,CACHE HIT,Cache
